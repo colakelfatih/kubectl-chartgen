@@ -1,3 +1,5 @@
+
+
 # kubectl-chartgen 🚀
 
 A powerful kubectl plugin that automatically generates Helm `values.yaml` files from existing Kubernetes resources. Perfect for migrating existing deployments to Helm charts or creating Helm templates from running applications.
@@ -25,7 +27,7 @@ A powerful kubectl plugin that automatically generates Helm `values.yaml` files 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/kubectl-chartgen.git
+git clone https://github.com/colakelfatih/kubectl-chartgen.git
 cd kubectl-chartgen
 
 # Build the binary
@@ -473,4 +475,4 @@ If you encounter any issues or have questions:
 
 ---
 
-**Happy Helm-ing! 🎉** 
+**Happy Helm-ing! 🎉**
